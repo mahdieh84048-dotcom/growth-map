@@ -1,0 +1,102 @@
+{
+  "title": "نقشه ۶ ماهه رشد",
+  "owner": "مهدیه بولائی",
+  "start": "2026-11-26",
+  "days": 182,
+  "months": [
+    {
+      "name": "آذر",
+      "endDay": 30,
+      "steps": [
+        1,
+        9
+      ]
+    },
+    {
+      "name": "دی",
+      "endDay": 60,
+      "steps": [
+        10,
+        17
+      ]
+    },
+    {
+      "name": "بهمن",
+      "endDay": 90,
+      "steps": [
+        18,
+        26
+      ]
+    },
+    {
+      "name": "اسفند",
+      "endDay": 119,
+      "steps": [
+        27,
+        35
+      ]
+    },
+    {
+      "name": "فروردین",
+      "endDay": 150,
+      "steps": [
+        36,
+        43
+      ]
+    },
+    {
+      "name": "اردیبهشت–خرداد",
+      "endDay": 182,
+      "steps": [
+        44,
+        50
+      ]
+    }
+  ],
+  "sections": {
+    "1": {
+      "short": "آموزش",
+      "note": "کسب‌وکار ۵۰ گام · فن بیان · عزت‌نفس"
+    },
+    "2": {
+      "short": "نقشه سفر",
+      "note": "۶ ماه، کجای مسیر هستی"
+    },
+    "3": {
+      "short": "تحلیل و KPI",
+      "note": "۱۰ شاخص، آزمون‌ها، تحلیل خطا"
+    }
+  },
+  "quiz": {
+    "pass": 80,
+    "retakeHours": 0,
+    "examAfter": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ]
+  },
+  "review": [
+    2,
+    7,
+    21,
+    60
+  ],
+  "monthlyActions": 20,
+  "englishTarget": "A2",
+  "background": "assets/bg.webp",
+  "cards": [
+    "assets/c1.webp",
+    "assets/c5.webp",
+    "assets/c2.webp"
+  ],
+  "branchPhotos": {
+    "edu-biz": "assets/c3.webp",
+    "sk-sp": "assets/c4.webp",
+    "sk-se": "assets/c6.webp"
+  },
+  "tower": "assets/tower.webp",
+  "content": "data/content.json"
+}
